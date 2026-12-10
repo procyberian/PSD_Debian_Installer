@@ -29,6 +29,11 @@ tramp
 # reftex files
 *.rel
 
+### PSD Debian Installer ###
+/build/
+*.iso
+*.iso.sha256
+
 # AUCTeX auto folder
 /auto/
 
