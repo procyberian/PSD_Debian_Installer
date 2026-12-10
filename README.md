@@ -2,6 +2,8 @@
 
 PSD(Procyberian Systems Distribution) Debian Netinstall small size ISO
 
+**Sürüm:** v2026 · [Değişiklik günlüğü](CHANGELOG.md) · [Sürümler](https://github.com/procyberian/PSD_Debian_Installer/releases)
+
 ## Debian 13 (trixie) netinstall ISO üretimi
 
 `custom_debian_trixie.sh` (veya kısayol `psd.sh`) Debian 13 tabanlı,
@@ -71,6 +73,21 @@ sudo dd if=psd-debian-13-trixie-amd64-netinst.iso of=/dev/sdX bs=4M status=progr
 
 > Not: ISO ağ üzerinden kurulum yapar; hedef makinede internet erişimi gerekir.
 
+### Sürüm doğrulama
+
+Yayımlanan ISO ile birlikte `.sha256` doğrulama dosyası da dağıtılır:
+
+```bash
+sha256sum -c psd-debian-13-trixie-amd64-netinst.iso.sha256
+```
+
+Beklenen çıktı satırı `psd-debian-13-trixie-amd64-netinst.iso: OK` olmalıdır.
+`v2026` sürümündeki ISO'nun SHA256 özeti:
+
+```
+5dffed5d43664c0ea55621fe6373c4cd50e7d22c979f5f070dbd8d1da3f73ab5
+```
+
 ## Free Software is all about Freedom of Speech
 
 Please visit [https://www.gnu.org/philosophy/free-sw.html](https://www.gnu.org/philosophy/free-sw.html)
@@ -91,27 +108,27 @@ A program is free software if the program's users have the four essential freedo
 
 QB Networks official GitHub README repository
 
-Copyright (C) 2024-2025 QB Networks
+Copyright (C) 2024-2027 QB Networks
 
-Copyright (C) 2017-2025 Masscollabs Services
+Copyright (C) 2017-2027 Masscollabs Services
 
-Copyright (C) 2017-2025 Procyberian and contributors
+Copyright (C) 2017-2027 Procyberian and contributors
 
-Copyright (C) 2017-2025 Mass Collaboration Labs and contributors
+Copyright (C) 2017-2027 Mass Collaboration Labs and contributors
 
-Copyright (C) 2017-2025 amassivus and contributors
+Copyright (C) 2017-2027 amassivus and contributors
 
-Copyright (C) 2024-2025 godigitalist and contributors
+Copyright (C) 2024-2027 godigitalist and contributors
 
-Copyright (C) 2024-2025 bilsege and contributors
+Copyright (C) 2024-2027 bilsege and contributors
 
-Copyright (C) 2024-2025 Birleşik Dergi Yazarları
+Copyright (C) 2024-2027 Birleşik Dergi Yazarları
 
-Copyright (C) 2025 Exsay and contributors
+Copyright (C) 2025-2027 Exsay and contributors
 
-Copyright (C) 2025 Açık Ağ ve katkıcıları
+Copyright (C) 2025-2027 Açık Ağ ve katkıcıları
 
-Copyright (C) 2025 cekirdek.xyz ve katkıcıları
+Copyright (C) 2025-2027 cekirdek.xyz ve katkıcıları
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published
